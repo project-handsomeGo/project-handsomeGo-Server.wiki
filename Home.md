@@ -1,5 +1,7 @@
 Welcome to the project-handsomeGo-Server wiki!
 
+baseurl : bghgu.tk:3000/api/
+
 API 명세서
 
  - [로그인](Login) 구현중
