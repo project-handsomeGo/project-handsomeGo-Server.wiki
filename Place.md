@@ -123,6 +123,7 @@ Authorization: token값(존재하지 않으면 게스트 로그인으로 간주)
         "myComment": "null / 내가 작성한 댓글",
         "comments": [
             {
+                "writer_name": "writer_name 05",
                 "comment_id": 27,
                 "writer_id": 10,
                 "comment_star": 2,
@@ -135,6 +136,7 @@ Authorization: token값(존재하지 않으면 게스트 로그인으로 간주)
                 "comment_pic4": null
             },
             {
+                "writer_name": "writer_name 04",
                 "comment_id": 26,
                 "writer_id": 9,
                 "comment_star": 2,
@@ -150,6 +152,7 @@ Authorization: token값(존재하지 않으면 게스트 로그인으로 간주)
               	"중간 생략..."  
             },
             {
+                "writer_name": "writer_name 01",
                 "comment_id": 2,
                 "writer_id": 1,
                 "comment_star": 1,
