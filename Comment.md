@@ -117,6 +117,7 @@ Authorization: token값
 | DELETE | /comments/{comment_id} | 댓글 삭제 |
 
 * 내가 작성한 댓글만 삭제 가능
+* 남이 작성한 댓글 삭제 요청시 404 반환
 
 ### 요청 헤더
 
