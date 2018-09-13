@@ -8,4 +8,5 @@ API 명세서
  - [순위](Rank)
  - [장소](Place)
  - [스탬프](Stamp)
+ - [평점](Comment)
  - [마이페이지](mypage)
