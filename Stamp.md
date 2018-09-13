@@ -78,7 +78,7 @@ Authorization: token값
 
 ### 응답 바디
 
-#### 스탬프 성공
+#### 스탬프 조회 성공
 
 ```json
 {
@@ -100,6 +100,54 @@ Authorization: token값
 ```json
 {
     "message": "Internel Server Error",
+    "data": null
+}
+```
+#### 인가 실패
+
+```json
+{
+    "message": "access denied",
+    "data": null
+}
+```
+------
+## 스탬프 적립
+
+| 메소드 | 경로               | 짧은 설명          |
+| ------ | ------------------ | ------------------ |
+| POST   | /stamps/{place_id} | 장소의 스탬프 적립 |
+
+### 요청 헤더
+
+```
+Content-Type: application/json
+Authorization: token값
+```
+
+### 응답 바디
+
+#### 스탬프 적립 성공
+
+```json
+{
+    "message": "Successful Get Stamp Data",
+    "data": null
+}
+```
+#### INTERNAL SERVER ERROR
+
+```json
+{
+    "message": "Internel Server Error",
+    "data": null
+}
+```
+#### 인가 실패
+
+```json
+{
+    "message": "access denied",
     "data": null
 }
 ```
