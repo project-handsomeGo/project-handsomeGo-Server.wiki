@@ -82,7 +82,8 @@ Authorization: token값
                 "place_address": "서울시 중구 정동",
                 "place_star": 1,
                 "place_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/20171020_145830.jpg",
-                "stamp_status": 1
+                "stamp_status": 1,
+                "stamp_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/stamp_1.png"
             },
             {
                 "place_id": 2,
@@ -90,7 +91,8 @@ Authorization: token값
                 "place_address": "서울시 마포구 증산로 87",
                 "place_star": 1,
                 "place_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/20171020_145830.jpg",
-                "stamp_status": 0
+                "stamp_status": 1,
+                "stamp_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/stamp_2.png"
             },
             {
               	"중간 생략..."  
@@ -101,11 +103,11 @@ Authorization: token값
                 "place_address": "서울시 종로구 장사동",
                 "place_star": 5,
                 "place_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/20171020_145830.jpg",
-                "stamp_status": 0
+                "stamp_status": 0,
+                "stamp_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/stamp_20.png"
             }
         ]
     }
-}
 }
 ```
 #### 인가 실패
