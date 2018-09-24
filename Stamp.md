@@ -90,6 +90,7 @@ Authorization: token값
         "place_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/20171020_145830.jpg",
         "stamp_date": "2018-09-13T10:06:36.000Z",
         "stamp_status": 0,
+        "stamp_pic": "https://s3.ap-northeast-2.amazonaws.com/project-handsomego/stamp_1.png",
         "rank": 18,
         "status": "스탬프를 찍었습니다."
     }
