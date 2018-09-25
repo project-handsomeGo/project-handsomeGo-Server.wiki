@@ -68,7 +68,7 @@
 
 ```json
 {
-    "message": "Successful Get Stamp Status Data",
+    "message": "Successful Get Place Data",
     "data": {
         "place_id": 1,
         "place_name": "덕수궁돌담길",
