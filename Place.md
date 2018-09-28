@@ -118,8 +118,8 @@ Authorization: token값(존재하지 않으면 게스트 로그인으로 간주)
 {
     "message": "Successful Get Comment List Data",
     "data": {
-        "message": "로그인 해주세요. / ~님 평가해 주세요. / ~님 평가해 주세요., / 평가 완료"
-        "status": "로그인 해주세요. / 스탬프를 먼저 찍어주세요. / 별점을 평가해주세요",
+        "message": "로그인 해주세요. / ~님 평가해 주세요. / ~님 평가해 주세요. / 평가 완료.",
+        "status": "로그인 해주세요. / 스탬프를 먼저 찍어주세요. / 별점을 평가해주세요. / 평가 완료.",
         "myComment": "null / 내가 작성한 댓글",
         "comments": [
             {
